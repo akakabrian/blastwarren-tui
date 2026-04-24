@@ -1,4 +1,4 @@
-"""RL exposure hooks for bomberman-tui.
+"""RL exposure hooks for blastwarren-tui.
 
 State vector (flat float32, compact: 15*13 + 8 = 203 dims):
     [0 : W*H]   grid channel:

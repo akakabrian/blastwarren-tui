@@ -1,4 +1,4 @@
-# bomberman-tui screenshots
+# blastwarren-tui screenshots
 
 ![hero](hero.svg)
 

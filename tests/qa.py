@@ -1,4 +1,4 @@
-"""Headless QA driver for bomberman-tui.
+"""Headless QA driver for blastwarren-tui.
 
     python -m tests.qa           # run all
     python -m tests.qa bomb      # run only scenarios whose name matches 'bomb'
@@ -13,9 +13,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Awaitable, Callable
 
-from bomberman_tui.app import BombermanApp
-from bomberman_tui import engine as E
-from bomberman_tui.engine import Game, Bomb
+from blastwarren_tui.app import BombermanApp
+from blastwarren_tui import engine as E
+from blastwarren_tui.engine import Game, Bomb
 
 OUT = Path(__file__).resolve().parent / "out"
 OUT.mkdir(exist_ok=True)
@@ -175,7 +175,7 @@ async def s_exit_revealed_wins(app, pilot):
 async def s_player_dies_on_flame(app, pilot):
     g = Game.new(seed=1)
     # Force a flame where the player stands.
-    from bomberman_tui.engine import Flame
+    from blastwarren_tui.engine import Flame
     g.flames.append(Flame(x=1, y=1, ticks=5))
     g.players[0].invuln_ticks = 0
     lives_before = g.players[0].lives

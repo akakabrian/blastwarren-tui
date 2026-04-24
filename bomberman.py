@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import argparse
 
-from bomberman_tui.app import run
+from blastwarren_tui.app import run
 
 
 def main() -> None:

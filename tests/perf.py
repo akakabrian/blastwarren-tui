@@ -1,11 +1,11 @@
-"""Micro-benchmarks for bomberman-tui hot paths."""
+"""Micro-benchmarks for blastwarren-tui hot paths."""
 
 from __future__ import annotations
 
 import time
 
-from bomberman_tui.engine import Game
-from bomberman_tui.app import BombermanApp
+from blastwarren_tui.engine import Game
+from blastwarren_tui.app import BombermanApp
 
 
 def bench_engine_tick() -> None:

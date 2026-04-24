@@ -1,50 +1,49 @@
- ⭘                                                                 Bomberman TUI — Level 1
-                                                                                                                              ┃ ┌─────────────────────────────┐
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │ Level  1                    │
-                                                                                                                              ┃ │        Level 1              │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │ P1  ♥♥·                     │
-                                                                                                                              ┃ │   bombs  1   fire  1        │
-                                                                                                                              ┃ │   speed  6   score 0        │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │ Enemies 4                   │
-                                                                                                                              ┃ │ Bombs   0                   │
-                                                                                                                              ┃ │ Tick    22                  │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ └─────────────────────────────┘
-                                                                                                                              ┃
-                                                                                                                              ┃ ┌─────────────────────────────┐
-                                                       ███████████████                                                        ┃ │                             │
-                                                       █o  ▒▓▒▓▒ ▒▓▒▓█                                                        ┃ │ Controls                    │
-                                                       █ █▒█▒█▒█▒█▒█ █                                                        ┃ │   ←→↑↓ / hjkl   P1 move     │
-                                                       █▓▒ ▒ ▒ ▒   ▒▓█                                                        ┃ │   space         P1 bomb     │
-                                                       █▒█▒█▒█▒█▒█ █▒█                                                        ┃ │   p             pause       │
-                                                       █ ▒▓▒▓▒▓▒  ▓▒▓█                                                        ┃ │   r             reset       │
-                                                       █▒█▒█ █▒█▒█▒█▒█                                                        ┃ │   n / P         next / prev │
-                                                       █▓ o▒▓ ▓▒▓▒▓ ▓█                                                        ┃ │   ?             help        │
-                                                       █▒█o█ █ █ █▒█ █                                                        ┃ │   q             quit        │
-                                                       █ ▒▓▒▓▒▓ ▓▒   █                                                        ┃ │                             │
-                                                       █▒█o█▒█▒█ █▒█▒█                                                        ┃ │                             │
-                                                       █▓▒▓ ▓▒  ▓▒▓ ▓█                                                        ┃ └─────────────────────────────┘
-                                                       ███████████████                                                        ┃
-                                                                                                                              ┃ ┌─────────────────────────────┐
-                                                                                                                              ┃ │▶ Level 1 — 4 enemies        │
-                                                                                                                              ┃ │✗ P1 died                    │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-  Level 1                                                                                                                     ┃ └─────────────────────────────┘
- p pause  r reset  n next  P prev  ? help  q quit                                                                                                   ▏^p palette
+Traceback (most recent call last):
+  File "/home/brian/AI/projects/tui-games/blastwarren-tui/bomberman.py", line 8, in <module>
+    from blastwarren_tui.app import run
+  File "/home/brian/AI/projects/tui-games/blastwarren-tui/blastwarren_tui/app.py", line 20, in <module>
+    from . import rl_hooks
+  File "/home/brian/AI/projects/tui-games/blastwarren-tui/blastwarren_tui/rl_hooks.py", line 29, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+^[[C
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,5 +1,5 @@
 [project]
-name = "bomberman-tui"
+name = "blastwarren-tui"
 version = "0.1.0"
 description = "Terminal-native Bomberman clone — grid action, bombs, enemies, chain reactions"
 requires-python = ">=3.10"
@@ -12,7 +12,7 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["bomberman_tui"]
+packages = ["blastwarren_tui"]
 
 [tool.setuptools.package-data]
-bomberman_tui = ["tui.tcss"]
+blastwarren_tui = ["tui.tcss"]

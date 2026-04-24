@@ -118,12 +118,12 @@ if scope permits within the phased build).
 ## Layout
 
 ```
-bomberman-tui/
+blastwarren-tui/
 ├── bomberman.py                 # entry: argparse → run(...)
 ├── pyproject.toml
 ├── Makefile
 ├── DECISIONS.md
-├── bomberman_tui/
+├── blastwarren_tui/
 │   ├── __init__.py
 │   ├── engine.py                # Game, Bomb, Enemy, tick, explosions
 │   ├── levels.py                # level generator (seeded)

@@ -1,4 +1,4 @@
-#!/home/brian/AI/projects/tui-games/bomberman-tui/.venv/bin/python3
+#!/home/brian/AI/projects/tui-games/blastwarren-tui/.venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys
